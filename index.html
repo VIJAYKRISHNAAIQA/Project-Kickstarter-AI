@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Project Planner</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.24.0",
+    "marked": "https://aistudiocdn.com/marked@^16.4.0",
+    "react-markdown": "https://aistudiocdn.com/react-markdown@^10.1.0"
+  }
+}
+</script>
+<style>
+  @media print {
+    body {
+      background-color: white !important;
+    }
+    .no-print {
+      display: none !important;
+    }
+    #print-area, #print-area * {
+      visibility: visible;
+      color: black !important;
+    }
+    #print-area {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+    }
+    .print-card {
+      background-color: #f9fafb !important;
+      border: 1px solid #e5e7eb !important;
+      border-radius: 0.75rem !important;
+      margin-bottom: 1.5rem !important;
+      box-shadow: none !important;
+      page-break-inside: avoid;
+    }
+     .print-card-header {
+      padding: 1rem !important;
+      border-bottom: 1px solid #e5e7eb !important;
+      display: flex;
+      align-items: center;
+    }
+    .print-card-header h3 {
+      font-size: 1.25rem !important;
+      font-weight: 600 !important;
+    }
+     .print-card-body {
+       padding: 1.5rem !important;
+     }
+  }
+</style>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-slate-900">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

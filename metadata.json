@@ -1,0 +1,5 @@
+{
+  "name": "AI Project Planner",
+  "description": "An AI-powered web application to help plan and scaffold complex software projects, including E2E testing strategies and code generation, using the Gemini API.",
+  "requestFramePermissions": []
+}
